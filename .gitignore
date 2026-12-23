@@ -1,0 +1,6 @@
+.qt/
+.hf-cache/
+whisper-small/
+__pycache__/
+.venv/
+demo-results.sqlite3*

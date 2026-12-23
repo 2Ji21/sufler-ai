@@ -1,0 +1,5 @@
+PySide6-Essentials==6.12.1
+faster-whisper==1.2.1
+numpy
+PyAudioWPatch
+RapidFuzz
