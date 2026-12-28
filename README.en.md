@@ -4,7 +4,9 @@
 
 A Windows MVP that demonstrates agent assistance. The app transcribes Russian speech locally, suggests replies from a playbook, and reads selected replies aloud. Autonomous telephony runs through a built-in call simulator.
 
-![Sufler AI after a successful simulated call, with the acceptance outcome saved to SQLite](demo-dialogue.png)
+**[▶ Watch the demo on YouTube](https://www.youtube.com/watch?v=vWes3zvoUoI)**
+
+[![Sufler AI after a successful simulated call, with the acceptance outcome saved to SQLite](demo-dialogue.png)](https://www.youtube.com/watch?v=vWes3zvoUoI)
 
 *A simulated call for Listok, a fictional service. The customer accepted the offer, and the outcome was saved to the local test database.*
 
